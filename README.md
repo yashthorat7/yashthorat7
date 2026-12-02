@@ -1,14 +1,14 @@
 <div align="center">
-  <a href="https://yashthorat.vercel.app"><img src="assets/banner.svg?v=5" width="100%" /></a>
+  <a href="https://yashthorat.vercel.app"><img src="assets/banner.svg" width="100%" /></a>
 </div>
 
 <div align="center">
   <nobr>
-    <a href="https://yashthorat7.github.io/resume-template"><img src="assets/contacts/contact1.svg?v=3" width="5.92%" /></a><!--
+    <a href="https://yashthorat7.github.io/resume-template"><img src="assets/contacts/contact1.svg" width="5.92%" /></a><!--
 --><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" width="17.9%" /><!--
---><a href="mailto:yshthrt@gmail.com"><img src="assets/contacts/contact2.svg?v=3" width="4.86%" /></a><!--
+--><a href="https://mail.google.com/mail/?view=cm&fs=1&to=yshthrt@gmail.com"><img src="assets/contacts/contact2.svg" width="4.86%" /></a><!--
 --><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" width="17.9%" /><!--
---><a href="https://linkedin.com/in/yashthorat7"><img src="assets/contacts/contact3.svg?v=3" width="5.92%" /></a><!--
+--><a href="https://linkedin.com/in/yashthorat7"><img src="assets/contacts/contact3.svg" width="5.92%" /></a><!--
 --><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" width="17.9%" /><!--
 --><a href="https://leetcode.com/u/yashthorat"><img src="assets/contacts/contact4.svg" width="5.68%" /></a><!--
 --><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" width="17.9%" /><!--
@@ -112,37 +112,41 @@
 
 <div align="center">
   <nobr>
-    <a href="https://github.com/yashthorat7/nodomo"><img src="assets/projects/project1.svg" width="23.935%" /></a><!--
---><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" width="1.42%" /><!--
---><a href="https://github.com/yashthorat7/learnrun"><img src="assets/projects/project2.svg" width="23.935%" /></a><!--
---><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" width="1.42%" /><!--
---><a href="https://github.com/yashthorat7/rawgen-ai"><img src="assets/projects/project3.svg" width="23.935%" /></a><!--
---><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" width="1.42%" /><!--
---><a href="https://github.com/yashthorat7/pandora-club"><img src="assets/projects/project4.svg" width="23.935%" /></a>
+    <a href="https://github.com/yashthorat7/nodomo"><img src="assets/projects/project1.svg" width="32.386%" /></a><!--
+--><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" width="1.421%" /><!--
+--><a href="https://github.com/yashthorat7/learnrun"><img src="assets/projects/project2.svg" width="32.386%" /></a><!--
+--><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" width="1.421%" /><!--
+--><a href="https://github.com/yashthorat7/rawgen-ai"><img src="assets/projects/project3.svg" width="32.386%" /></a>
   </nobr>
 </div>
 
 <div align="center">
   <nobr>
-    <a href="https://github.com/yashthorat7/whilecode"><img src="assets/projects/project5.svg" width="23.935%" /></a><!--
---><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" width="1.42%" /><!--
---><a href="https://github.com/yashthorat7/spendfriend-ai"><img src="assets/projects/project6.svg" width="23.935%" /></a><!--
---><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" width="1.42%" /><!--
---><a href="https://github.com/yashthorat7/techathons"><img src="assets/projects/project7.svg" width="23.935%" /></a><!--
---><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" width="1.42%" /><!--
---><a href="https://github.com/yashthorat7/findmycandy"><img src="assets/projects/project8.svg" width="23.935%" /></a>
+    <a href="https://github.com/yashthorat7/pandora-club"><img src="assets/projects/project4.svg" width="32.386%" /></a><!--
+--><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" width="1.421%" /><!--
+--><a href="https://github.com/yashthorat7/whilecode"><img src="assets/projects/project5.svg" width="32.386%" /></a><!--
+--><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" width="1.421%" /><!--
+--><a href="https://github.com/yashthorat7/spendfriend-ai"><img src="assets/projects/project6.svg" width="32.386%" /></a>
   </nobr>
 </div>
 
 <div align="center">
   <nobr>
-    <a href="https://github.com/yashthorat7/musix"><img src="assets/projects/project9.svg" width="23.935%" /></a><!--
---><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" width="1.42%" /><!--
---><a href="https://github.com/yashthorat7/pirates-hunt"><img src="assets/projects/project10.svg" width="23.935%" /></a><!--
---><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" width="1.42%" /><!--
---><a href="https://github.com/yashthorat7/password123"><img src="assets/projects/project11.svg" width="23.935%" /></a><!--
---><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" width="1.42%" /><!--
---><a href="https://github.com/yashthorat7?tab=repositories"><img src="assets/projects/project12.svg" width="23.935%" /></a>
+    <a href="https://github.com/yashthorat7/techathons"><img src="assets/projects/project7.svg" width="32.386%" /></a><!--
+--><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" width="1.421%" /><!--
+--><a href="https://github.com/yashthorat7/findmycandy"><img src="assets/projects/project8.svg" width="32.386%" /></a><!--
+--><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" width="1.421%" /><!--
+--><a href="https://github.com/yashthorat7/musix"><img src="assets/projects/project9.svg" width="32.386%" /></a>
+  </nobr>
+</div>
+
+<div align="center">
+  <nobr>
+    <a href="https://github.com/yashthorat7/pirates-hunt"><img src="assets/projects/project10.svg" width="32.386%" /></a><!--
+--><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" width="1.421%" /><!--
+--><a href="https://github.com/yashthorat7/password123"><img src="assets/projects/project11.svg" width="32.386%" /></a><!--
+--><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" width="1.421%" /><!--
+--><a href="https://github.com/yashthorat7?tab=repositories"><img src="assets/projects/project12.svg" width="32.386%" /></a>
   </nobr>
 </div>
 
@@ -150,14 +154,16 @@
 
 <div align="center">
   <nobr>
-    <a href="https://drive.google.com/drive/folders/1Xgq31XgY4vOyFGK93IGFrxiAKYEVu_ky?usp=sharing"><img src="assets/achievements/achievement1.svg?v=1" width="32.386%" /></a><!--
+    <a href="https://drive.google.com/drive/folders/1Xgq31XgY4vOyFGK93IGFrxiAKYEVu_ky?usp=sharing"><img src="assets/achievements/achievement1.svg" width="32.386%" /></a><!--
 --><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" width="1.421%" /><!--
---><a href="https://www.youtube.com/watch?v=ooXj4YrZSBk"><img src="assets/achievements/achievement2.svg?v=1" width="32.386%" /></a><!--
+--><a href="https://www.youtube.com/watch?v=ooXj4YrZSBk"><img src="assets/achievements/achievement2.svg" width="32.386%" /></a><!--
 --><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" width="1.421%" /><!--
---><a href="https://pandoraclub.vercel.app"><img src="assets/achievements/achievement3.svg?v=1" width="32.386%" /></a>
+--><a href="https://pandoraclub.vercel.app"><img src="assets/achievements/achievement3.svg" width="32.386%" /></a>
   </nobr>
 </div>
 
+<br>
+
 <div align="center">
-  <img src="assets/footer.svg?v=2" width="100%" />
+  <img src="assets/footer.svg" width="100%" />
 </div>
